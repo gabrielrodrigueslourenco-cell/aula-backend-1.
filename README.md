@@ -1,5 +1,5 @@
 # aula-backend-1
-**Nome:** Gabriel henrique rodrigues lourenço 
+**Nome:** Gabriel Henrique rodrigues lourenço 
 
 **turma:** tecnico desenvolvimento de sistemas - 2A
 
